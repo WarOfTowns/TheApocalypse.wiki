@@ -6,11 +6,11 @@ Lengte
 5' 10" (178 centimeter)  
 Gewicht
 141.2 pond (64.2 kilogram)
-Bloedgroep
+Bloedgroep  
 O-
-GEBOORTEDATUM
-Geboortedatum
+
+Geboortedatum  
 August 16, 1995
-Leeftijd
+Leeftijd  
 21 jaar oud
 
