@@ -1,15 +1,15 @@
 You are a US Navy SEAL and your group is 1st Special Forces Group.  
-His name is Billy M. Furr  
+His name is Billy Furr  
 
 PHYSICAL CHARACTERISTICS  
-Lengte 
+Long
 **5' 10" (178 centimeter)  **
-Gewicht
+Weight
 **141.2 pond (64.2 kilogram)  **
-Bloedgroep  
+Bloodgroup
 **O-  **
-Geboortedatum  
+Date of born
 **August 16, 1995  **
-Leeftijd  
-**21 jaar oud  **
+Age
+**21 jaar old  **
 
