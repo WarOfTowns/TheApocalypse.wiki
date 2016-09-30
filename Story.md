@@ -3,14 +3,13 @@ His name is Billy M. Furr
 
 PHYSICAL CHARACTERISTICS  
 Lengte 
-5' 10" (178 centimeter)  
+**5' 10" (178 centimeter)  **
 Gewicht
-141.2 pond (64.2 kilogram)  
-
+**141.2 pond (64.2 kilogram)  **
 Bloedgroep  
-O-  
+**O-  **
 Geboortedatum  
-August 16, 1995
+**August 16, 1995  **
 Leeftijd  
-21 jaar oud
+**21 jaar oud  **
 
