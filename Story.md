@@ -8,7 +8,7 @@ Gewicht
 141.2 pond (64.2 kilogram)  
 
 Bloedgroep  
-O-
+O-  
 Geboortedatum  
 August 16, 1995
 Leeftijd  
