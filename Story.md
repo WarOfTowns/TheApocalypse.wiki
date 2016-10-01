@@ -5,7 +5,7 @@ PHYSICAL CHARACTERISTICS
 Long
 **5' 10" (178 centimeter)  **
 Weight
-**141.2 pond (64.2 kilogram)  **
+141.2 pond (64.2 kilogram)  **
 Bloodgroup
 **O-  **
 Date of born
